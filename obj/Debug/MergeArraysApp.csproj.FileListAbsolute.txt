@@ -1,0 +1,10 @@
+C:\Users\Tripsize\Desktop\prog\MergeArraysApp\bin\Debug\MergeArraysApp.exe.config
+C:\Users\Tripsize\Desktop\prog\MergeArraysApp\bin\Debug\MergeArraysApp.exe
+C:\Users\Tripsize\Desktop\prog\MergeArraysApp\bin\Debug\MergeArraysApp.pdb
+C:\Users\Tripsize\Desktop\prog\MergeArraysApp\obj\Debug\MergeArraysApp.csproj.AssemblyReference.cache
+C:\Users\Tripsize\Desktop\prog\MergeArraysApp\obj\Debug\MergeArraysApp.Form1.resources
+C:\Users\Tripsize\Desktop\prog\MergeArraysApp\obj\Debug\MergeArraysApp.Properties.Resources.resources
+C:\Users\Tripsize\Desktop\prog\MergeArraysApp\obj\Debug\MergeArraysApp.csproj.GenerateResource.cache
+C:\Users\Tripsize\Desktop\prog\MergeArraysApp\obj\Debug\MergeArraysApp.csproj.CoreCompileInputs.cache
+C:\Users\Tripsize\Desktop\prog\MergeArraysApp\obj\Debug\MergeArraysApp.exe
+C:\Users\Tripsize\Desktop\prog\MergeArraysApp\obj\Debug\MergeArraysApp.pdb
